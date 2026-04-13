@@ -1,0 +1,10 @@
+margin: 0px 30px;
+    padding: 10px 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    
+    backdrop-filter: blur(12px);
+    border-radius: 50px;
+}

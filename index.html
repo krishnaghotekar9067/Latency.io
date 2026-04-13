@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Latency.dev</title>
+
+  <script type="module" src="https://unpkg.com/@google/model-viewer/dist/model-viewer.min.js"></script>
+  <link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+  <!-- BACKGROUND -->
+  <div class="baground">
+    <div id="bg-animation"></div>
+    <div class="cursor" id="cursor"></div>
+  </div>
+
+  <!-- NAVBAR -->
+  <div class="navbar">
+    <div class="nav-links">
+      <a href="#Home" class="active">Home</a>
+      <a href="#About">About</a>
+      <a href="#Services">Services</a>
+      <a href="#projects">Projects</a>
+    </div>
+
+    <div class="nav-right">
+      <button class="menu-btn">Menu</button>
+      <button class="dot-btn">•••</button>
+    </div>
+  </div>
+
+  <!-- HERO -->
+ <!-- HERO -->
+<section class="container" id="Home">
+    <div class="left">
+      <span>Welcome,</span>
+      <h2> to Latency.io</h2>
+      <p>
+        At Latency, we specialize in crafting high-quality websites that combine performance, design, and functionality.
+        We don’t just build websites—we create digital experiences that help brands grow, convert users, and scale
+        efficiently.
+      </p>
+
+      <p>
+        From landing pages to full-scale platforms, our approach is focused on speed, clean code, and user experience.
+        Every project is built to be fast, responsive, and optimized for real-world performance.
+      </p>
+    </div>
+
+    <div class="right">
+      <model-viewer src="macbook.glb" auto-rotate camera-controls disable-zoom>
+      </model-viewer>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+ <!-- ABOUT -->
+<section class="page2" id="About">
+    <div class="about-content">
+      <h2>About Latency.io</h2>
+      <p>We build fast, data-driven marketing systems that scale your business.</p>
+    </div>
+
+    <div class="about-cards">
+        <div class="card">
+          <div class="icon-box"></div>
+          <h3>Landing Pages</h3>
+          <p>High-converting landing pages designed to capture attention and drive results.</p>
+        </div>
+
+        <div class="card">
+          <div class="icon-box"></div>
+          <h3>Frontend Development</h3>
+          <p>Clean, modern UI built with performance and user experience in mind.</p>
+        </div>
+
+        <div class="card">
+          <div class="icon-box"></div>
+          <h3>Website Optimization</h3>
+          <p>Speed, SEO, and performance improvements to maximize your site’s potential.</p>
+        </div>
+    </div>
+  </section>
+<!-- SERVICES -->
+<section class="section" id="Services">
+
+  <!-- SERVICES -->
+  <div class="service s1">Custom Websites</div>
+  <div class="service s2">Landing Pages</div>
+  <div class="service s3">Frontend Dev</div>
+  <div class="service s4">Optimization</div>
+
+  <!-- LAPTOP -->
+  <div class="">
+    <model-viewer src="model.glb" auto-rotate camera-controls disable-zoom    min-camera-orbit="auto 80deg auto"
+  max-camera-orbit="auto 100deg auto"
+
+  auto-rotate
+  rotation-per-second="100deg" style="display: block;
+  position: relative;
+  contain: strict;
+  width: 300px;
+  height: 243px;"   ></model-viewer>
+  </div>
+
+</section>
+
+
+<!-- PROJECTS -->
+<section class="project" id="projects">
+  <div class="content">
+    <h1>project</h1> <br>
+    <p>Learning through exploration, growing through discovery.</p>
+  </div>
+  
+    <div class="projects">
+      <div class="about-cards" id="about-card">
+        <div class="card">
+          <img class="projectimage" src="3d-realistic-globe-with-musical-elements.jpg" alt="">
+          <h3>Landing Pages</h3>
+          <p>High-converting landing pages designed to capture attention and drive results.</p>
+        </div>
+        <div class="card">
+          <h3>Landing Pages</h3>
+          <p>High-converting landing pages designed to capture attention and drive results.</p>
+        </div>
+        <div class="card">
+          <h3>Landing Pages</h3>
+          <p>High-converting landing pages designed to capture attention and drive results.</p>
+        </div>
+        <div class="card">
+          <h3>Landing Pages</h3>
+          <p>High-converting landing pages designed to capture attention and drive results.</p>
+        </div>
+        <div class="card">
+          <h3>Landing Pages</h3>
+          <p>High-converting landing pages designed to capture attention and drive results.</p>
+        </div>
+        <div class="card">
+          <h3>Landing Pages</h3>
+          <p>High-converting landing pages designed to capture attention and drive results.</p>
+        </div>
+          <div class="card">
+          <h3>Landing Pages</h3>
+          <p>High-converting landing pages designed to capture attention and drive results.</p>
+        </div>
+
+          <div class="card">
+          <h3>Landing Pages</h3>
+          <p>High-converting landing pages designed to capture attention and drive results.</p>
+        </div>
+
+
+    </div>
+    </div>
+</section>
+
+
+  <script src="script.js">
+
+
+  </script>
+
+</body>
+
+</html>
